@@ -1,0 +1,67 @@
+Verdalynk is  a marketplace, a B2B platform in the renewable energy sector, connecting suppliers of green energy products and service providers with companies, NGOs, and individuals looking for sustainable energy solutions.
+The platform must include two main spaces:
+1.	A Marketplace Produits (for solar panels, batteries, inverters, etc.).
+2.	A Marketplace Services (for installation, maintenance, energy consulting, etc.).
+________________________________________
+🧩 Main Features to Implement
+🟢 1. Accueil
+•	Present Verdalynk’s , some products and some services
+•	Two main call-to-action buttons:
+o	“nos produits” → redirects to Marketplace Produits.
+o	“nos services” → redirects to Marketplace Services.
+•	Highlight categories (Solaire, Biomasse, Éolien, Hydro, etc.).
+•	Include a banner, key statistics, testimonials, and partner logos.
+________________________________________
+🟣 2. Marketplace 
+•	Display renewable energy products from verified suppliers.
+•	Features:
+o	Search bar and filters (catégorie, prix, localisation).
+o	Product cards (image, titre, description, prix, fournisseur).
+o	Product details page: technical specs + contact or order button.
+o	Simulated order system for MVP (no real payment integration).
+•	Admin validation before product publication.
+________________________________________
+🟠 3. Prestataires de Services
+•	Directory of service providers in renewable energy (installers, consultants, etc.).
+•	Features:
+o	Search bar and filters (type de service, région).
+o	Service provider cards (logo, nom, expertise, zone d’intervention).
+o	Detail page with service description and “Demander un devis” button.
+•	Messaging or contact form between clients and providers.
+________________________________________
+🟠 4. Nous contacter
+•	A page when customers can send us e-mail or write to us on whatsapp
+________________________________________
+🟠 4. A propos
+•	Presenting verdalynk, who we are, our vision and our team
+________________________________________
+
+🔵 6. Tableau de Bord 
+Three dashboard types based on user role:
+1.	Fournisseur → add/manage products, view simulated orders.
+2.	Prestataire → add/manage services, view client requests.
+3.	Client → follow orders, send service requests, manage favorites.
+Include analytics blocks:
+•	Total produits / services publiés
+•	Nombre de vues
+•	Interactions ou demandes reçues
+•	Conversion rates
+________________________________________
+🟢 7. Compte Utilisateur / Authentification
+•	Signup/Login system with role selection:
+o	Client
+o	Fournisseur
+o	Prestataire de services
+•	Each user can edit their Profil (nom, entreprise, secteur, contact, logo).
+•	Access to personal dashboard after login.
+________________________________________
+⚙️ 8. Admin Panel
+•	View and manage all users, products, and services.
+•	Validate or reject supplier and service provider listings.
+•	Access to general analytics: number of users, active listings, engagement rate.
+________________________________________
+🧠 9. Technical & Backup Features
+•	Fully responsive design (desktop, tablet, mobile).
+•	Automatic daily data backup (use Firebase or Supabase backup simulation).
+•	Export data (CSV or Excel).
+•	Email notification system for new user registration or product approval.
